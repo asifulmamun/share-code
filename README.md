@@ -52,8 +52,24 @@ It is a library, not one app: open the file you need, or run one starter project
 - [docs/architecture.md](docs/architecture.md) and [docs/structure.md](docs/structure.md)
 - Tasks, plans and logs: `docs/tasks/`, `docs/plans/`, `docs/logs/` (see [skills/task-log-manage](skills/task-log-manage/SKILL.md))
 
-## Caution
+## History
 
-Some notes contain example passwords and server IPs, and some scripts (Windows activation, BIOS password generator)
-may break licence terms or be misused. Read [docs/analysis.md#problems-found](docs/analysis.md#problems-found) before
-using them.
+### Changelog — fixes applied
+
+- **2026-12-19, commit `3965fe0`:** replaced personal passwords and public cloud-server IPs in the current notes with
+  placeholders (`your_password`, `<server-ip>`). Files: `windows/computer-fileLock.txt`,
+  `database/mysql/mysql-basic-etc.txt`, `database/mysql/db-import-export.md`,
+  `ubuntu/10.0.file_upload_download_via_scp.txt`, `ubuntu/14.0.gcp_connect_with_ubuntu.txt`.
+  No behaviour changes beyond that: `computer-fileLock.txt` now unlocks with whatever you put in place of `your_password`.
+- **2026-12-19, commit `189a98e`:** added docs, `AGENTS.md`, `CLAUDE.md`, skills and READMEs.
+
+### Known issues / security notes
+
+- **Exposed values stay in git history.** The passwords and server IPs above were public in this repo for years and
+  git history was not rewritten. If any of those passwords are still used anywhere (MySQL users, the folder lock, other
+  accounts), change them, and check that the old GCP servers are shut down or locked down.
+- **`webpack/webpack-1` will not build** as committed: `init.js` and its `src/js/` entry files are missing.
+- **Licence-risky scripts:** the Windows activation scripts in `windows/` activate Windows without a bought licence, and
+  `bios-pwgen-fsi-6x4dec.py` unlocks laptop BIOS passwords. Use only on machines you own and are licensed for.
+- `windows/computer-fileLock.txt` only hides a folder; it is not real protection.
+- More detail: [docs/analysis.md#problems-found](docs/analysis.md#problems-found).

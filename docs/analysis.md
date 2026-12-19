@@ -30,7 +30,8 @@ for create code or share in blog or forum etc."
 
 ## Problems found
 
-Recorded only. Nothing was changed in this pass.
+Items 1 and 2 were fixed in the current files on 2026-12-19 (commit `3965fe0`); the old values remain in git
+history. The rest are recorded only.
 
 1. **Personal passwords in a public repo.** A real-looking personal password is hardcoded in
    `windows/computer-fileLock.txt` (folder-lock unlock check) and a personal-looking MySQL password appears in

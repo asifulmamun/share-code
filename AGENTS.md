@@ -29,11 +29,20 @@ See [docs/analysis.md](docs/analysis.md), [docs/architecture.md](docs/architectu
   Known existing problems are listed in [docs/analysis.md](docs/analysis.md#problems-found).
 - Do not run `npm install` in a webpack folder unless the task needs it; `node_modules/` is git-ignored.
 
-## Tasks, plans and logs
+## Tasks, plans and logs (owner's convention)
 
-- Plans: `docs/plans/`. Tasks: `docs/tasks/index.md` + one file per task. Logs: `docs/logs/index.md` + one file per log.
-- Logs and the logs index start with a "do not read unless needed" header. Open a log only when the index points to it, to save tokens.
-- Follow the skill in [skills/task-log-manage/SKILL.md](skills/task-log-manage/SKILL.md).
+The owner uses the same docs convention in all their repos. Keep it going.
+
+- **Plans** go in `docs/plans/` (one file per plan).
+- **Tasks** go in `docs/tasks/`: a table in `docs/tasks/index.md` plus one file per task. Prepare the tasks for each
+  affected area before starting work.
+- **When a task is finished it becomes a log:** write `docs/logs/YYYY-MM-DD-slug.md` (what was done, files changed,
+  result, open issues) and add a row to `docs/logs/index.md`.
+- **Logs and the logs index start with a "Do not read unless needed" header.** Why: logs grow forever, and reading
+  them every session wastes tokens and context. Agents read `AGENTS.md`, the tasks and the plans by default, and open
+  a log only when the index points to something they need.
+- **Future agents keep the log going:** every finished piece of work, including docs and fixes, gets a log entry.
+- Step-by-step rules: [skills/task-log-manage/SKILL.md](skills/task-log-manage/SKILL.md).
 
 ## Commits
 

@@ -31,6 +31,7 @@ docs/
     analysis.md
     architecture.md
     logs/
+        2026-12-19-redact-secrets-and-history.md
         2026-12-19-repo-analysis-and-docs.md
         index.md
     plans/
