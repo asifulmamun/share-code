@@ -34,7 +34,7 @@
         Bye
 
 #### Login to DB with Direct Password
-        asifulmamun@asifulmamun:~/Downloads$ mysql -u asifulmamun -p1998
+        asifulmamun@asifulmamun:~/Downloads$ mysql -u asifulmamun -pyour_password
         mysql: [Warning] Using a password on the command line interface can be insecure.
         Welcome to the MySQL monitor.  Commands end with ; or \g.
         Your MySQL connection id is 11
@@ -55,13 +55,13 @@
 ```mysqldump -u username -p database_name > /path/to/backup.sql```
 
 #### Import Data to existing DB with Direct password
-    Below command `asifulmamun@asifulmamun:~/Downloads$ mysql -u asifulmamun -p1998 febbms < ahobanbl_febbms.sql`
-    Here -p1998 means: -p means password and where password was 1998.
+    Below command `asifulmamun@asifulmamun:~/Downloads$ mysql -u asifulmamun -pyour_password febbms < ahobanbl_febbms.sql`
+    Here -pyour_password means: -p means password and where password was your_password.
     Here -u means: user and asifulmamun is username of DB user.
 
-        asifulmamun@asifulmamun:~/Downloads$ mysql -u asifulmamun -p1998 febbms < ahobanbl_febbms.sql
+        asifulmamun@asifulmamun:~/Downloads$ mysql -u asifulmamun -pyour_password febbms < ahobanbl_febbms.sql
         mysql: [Warning] Using a password on the command line interface can be insecure.
-        asifulmamun@asifulmamun:~/Downloads$ mysql -u asifulmamun -p1998
+        asifulmamun@asifulmamun:~/Downloads$ mysql -u asifulmamun -pyour_password
         mysql: [Warning] Using a password on the command line interface can be insecure.
         Welcome to the MySQL monitor.  Commands end with ; or \g.
         Your MySQL connection id is 13

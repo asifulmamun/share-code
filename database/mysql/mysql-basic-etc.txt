@@ -8,14 +8,14 @@ ALTER USER 'root'@'localhost' IDENTIFIED WITH 'mysql_native_password' BY 'new_pa
 FLUSH PRIVILEGES;
 
 // For Remote access
-mysql --host=35.184.239.145 --user=root --password=Password         - mysql --host=<ip or host> --user=root --password=password
+mysql --host=<server-ip> --user=root --password=Password         - mysql --host=<ip or host> --user=root --password=password
   OR
-mysql --host=35.184.239.145 --user=root --password                  - mysql --host=<ip or host> --user=root --password
+mysql --host=<server-ip> --user=root --password                  - mysql --host=<ip or host> --user=root --password
 
 // For Remote access with database
-mysql --host=35.184.239.145 --user=root --password=Password wp          - mysql --host=<ip or host> --user=root --password=password <database name>
+mysql --host=<server-ip> --user=root --password=Password wp          - mysql --host=<ip or host> --user=root --password=password <database name>
   OR
-mysql --host=35.184.239.145 --user=root --password                      - mysql --host=<ip or host> --user=root --password <database name
+mysql --host=<server-ip> --user=root --password                      - mysql --host=<ip or host> --user=root --password <database name
 
 
 
@@ -24,7 +24,7 @@ mysql --host=35.184.239.145 --user=root --password                      - mysql 
 SELECT user FROM mysql.user;
 
 // Create USER
-CREATE USER 'asifulmamun'@'localhost' IDENTIFIED BY '1998';
+CREATE USER 'asifulmamun'@'localhost' IDENTIFIED BY 'your_password';
 
 // Delete User
 DROP USER 'username'@'localhost';
